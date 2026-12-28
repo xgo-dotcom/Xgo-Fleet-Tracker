@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xgo Fleet Tracker — Demo v100.0</title>
+<title>Xgo Fleet Tracker — Demo v1000.0</title>
 <style>
   *{box-sizing:border-box}
   :root{--radius:16px;--shadow:0 6px 24px rgba(11,61,92,.10),0 1px 4px rgba(11,61,92,.08);--accent:#0b6e4f;--ink:#1c2b33;--muted:#5a6b73;--bg1:#eef4f7;--bg2:#f2f5f7;--card:rgba(255,255,255,.86);--line:#dfe6ea;--line2:#e6ebee;--field:#fff}
@@ -135,10 +135,29 @@
   .timeline small{color:var(--muted)}
   @media print{.head-actions,.controls,#pauseBtn,#resumeBtn,#clearLogBtn{display:none!important}}
 </style>
+<style id="xgo-spec-style">
+/* Xgo new specifications v1000.0 (28 Dec 2026): left icon rail, phone-first, no overflow */
+html{overflow-x:hidden}
+body{padding-left:56px !important}
+img,canvas,video,iframe,svg{max-width:100%}
+input,select,textarea,button{max-width:100%}
+.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:52px;z-index:9999;display:flex;flex-direction:column;gap:6px;align-items:center;padding:10px 4px;overflow-y:auto;overflow-x:hidden;background:#070d18;border-right:1px solid #1e3a5f;box-sizing:border-box;scrollbar-width:thin}
+.xgo-rail button{flex:0 0 auto;width:42px;height:42px;border-radius:10px;border:1px solid #1e3a5f;background:#0b1626;color:#7dd3fc;font-size:17px;line-height:1;cursor:pointer;padding:0}
+.xgo-rail button:hover,.xgo-rail button:focus-visible{background:#12325a;color:#fff;outline:2px solid #38bdf8;outline-offset:1px}
+.xgo-ver{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 9px;border-radius:999px;background:#0b2a4a;color:#7dd3fc;border:1px solid #1e5a8a;font-size:12px;font-weight:700;letter-spacing:.04em}
+.xgo-spec-help{box-sizing:border-box;width:calc(100% - 24px);max-width:960px;margin:18px auto;padding:16px 18px;background:#0b1220;color:#e2e8f0;border:1px solid #1e3a5f;border-radius:14px;line-height:1.55;font-size:15px;text-align:left}
+.xgo-spec-help h2{margin:0 0 8px;font-size:19px;color:#fff}
+.xgo-spec-help h3{margin:14px 0 6px;font-size:15px;color:#7dd3fc}
+.xgo-spec-help ol{margin:6px 0;padding-left:22px}
+.xgo-spec-help p{margin:6px 0}
+pre{overflow-x:auto;max-width:100%}
+.table-wrap{overflow-x:auto;max-width:100%}
+@media print{.xgo-rail,.xgo-spec-help{display:none !important}body{padding-left:0 !important}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
-  <h1><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="vertical-align:-5px"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg> Xgo Fleet Tracker <span style="font-size:13px;font-weight:600;opacity:.85">v100.0</span></h1>
+  <h1><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="vertical-align:-5px"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg> Xgo Fleet Tracker <span style="font-size:13px;font-weight:600;opacity:.85">v1000.0</span></h1><span class="xgo-ver">v1000.0</span>
   <p>Track your fleet, simply. See where your demo vehicles are, how they're travelling, and what needs attention — all in one clean view.</p>
   <span class="badge">DEMO DATA ONLY — no real GPS, no real vehicle tracking, no live data</span>
   <div class="head-actions">
@@ -311,7 +330,7 @@
       <p class="note" id="postalCopyMsg" aria-live="polite"></p>
     </div>
   </div>
-  <p class="note">Xgo Fleet Tracker v100.0 — demo only. No real GPS, no real vehicle tracking, no live data, and no location of any real person or vehicle is shown or stored.</p>
+  <p class="note">Xgo Fleet Tracker v1000.0 — demo only. No real GPS, no real vehicle tracking, no live data, and no location of any real person or vehicle is shown or stored.</p>
 </main>
 <footer>Privacy: this demo runs entirely in your browser &mdash; no account, no server, no location is sent or stored anywhere. Theme, units and acknowledged-alert choices are saved only in this browser (localStorage) and can be cleared with Reset demo data.<br>Built as an original Xgo demo inspired by fleet-tracking dashboards. No third-party branding, logos, text or assets copied. All vehicles, drivers, locations, trips and alerts are invented examples.</footer>
 <script>
@@ -729,5 +748,60 @@
 })();
 </script>
 <footer class="xgo-copyright" style="text-align:center;font-size:12px;opacity:.7;padding:12px;">© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.</footer>
+
+<nav class="xgo-rail" aria-label="Xgo Fleet Tracker sections">
+  <button type="button" data-xgo-target="top" title="Top" aria-label="Scroll to top">⌂</button>
+  <button type="button" data-xgo-target="0" title="Simulation controls — demo" aria-label="Go to section: Simulation controls — demo">▦</button>
+  <button type="button" data-xgo-target="1" title="Live map — demo" aria-label="Go to section: Live map — demo">◉</button>
+  <button type="button" data-xgo-target="2" title="Kilometres today by vehicle — demo" aria-label="Go to section: Kilometres today by vehicle — demo">☰</button>
+  <button type="button" data-xgo-target="3" title="Demo week — kilometres per day" aria-label="Go to section: Demo week — kilometres per day">▤</button>
+  <button type="button" data-xgo-target="4" title="Trip history — demo" aria-label="Go to section: Trip history — demo">⬢</button>
+  <button type="button" data-xgo-target="5" title="Your fleet — 6 demo vehicles" aria-label="Go to section: Your fleet — 6 demo vehicles">✦</button>
+  <button type="button" data-xgo-target="6" title="Vehicle detail" aria-label="Go to section: Vehicle detail">⬣</button>
+  <button type="button" data-xgo-target="help" title="Help, limits and privacy" aria-label="Go to help, limits and privacy">?</button>
+</nav>
+<section class="xgo-spec-help" id="xgo-help" aria-label="Help, honest limits and privacy">
+  <h2>Xgo Fleet Tracker <span class="xgo-ver">v1000.0</span></h2>
+  <p>Use the icon rail on the left to jump between sections on your phone — every button works. This is a separate, single-purpose Xgo package.</p>
+  <h3>How to use</h3>
+  <ol>
+    <li>Watch the 6 demo vehicles on the map and check the stats cards (active, km, fuel, alerts).</li>
+    <li>Use the simulation controls to pause, step, reset or change speed.</li>
+    <li>Search/filter/sort the fleet list and tap a vehicle (list or map pin) for its detail.</li>
+    <li>Review trip history and alerts, and try the Postal Tracker with a demo tracking number.</li>
+  </ol>
+  <h3>Honest limits</h3>
+  <p>Demo data only — no real GPS, no real vehicle or parcel tracking, no live data and no carrier/Australia Post API. Demo pins and parcels are invented and are not real locations.</p>
+  <h3>Local &amp; privacy</h3>
+  <p>Local-first: theme, units and acknowledged alerts save only in this browser (localStorage), with no account or server. One exception: when online, the Google Maps background tiles load from Google (no API key, and this app sends no location to Google); offline, the drawn fallback map is used instead.</p>
+  <p>© Joel Garland / Xgo — All Rights Reserved. Ask first / open an issue before coding; pull requests only, at least one approval, and moelzy merges.</p>
+</section>
+
+<script>
+/* Xgo v1000.0 left icon rail: every button scrolls to top, a section, or help */
+(function(){
+  function go(el){
+    if(!el){try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){window.scrollTo(0,0);}return;}
+    var panel=el.closest?el.closest('[id^="panel-"],[id^="tab-"]'):null;
+    if(panel){
+      var key=panel.id.replace(/^(panel|tab)-/,'');
+      var tab=document.querySelector('[data-tab="'+key+'"]')||document.getElementById('tab'+key.charAt(0).toUpperCase()+key.slice(1));
+      if(tab&&el.offsetParent===null){try{tab.click();}catch(e){}}
+    }
+    if(el.offsetParent===null){var vis=heads.filter(function(h){return h.offsetParent!==null;})[0];if(vis&&vis!==el)el=vis;}
+    try{el.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){try{el.scrollIntoView();}catch(e2){}}
+  }
+  var heads=Array.prototype.slice.call(document.querySelectorAll('h2')).filter(function(h){return !h.closest('#xgo-help');});
+  document.querySelectorAll('.xgo-rail button[data-xgo-target]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var t=btn.getAttribute('data-xgo-target');
+      if(t==='top'){go(null);}
+      else if(t==='help'){go(document.getElementById('xgo-help'));}
+      else{go(heads[parseInt(t,10)]||null);}
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

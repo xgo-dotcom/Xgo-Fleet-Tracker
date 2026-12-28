@@ -1,4 +1,4 @@
-# Xgo Fleet Tracker — Demo
+# Xgo Fleet Tracker — Demo — v1000.0
 
 An original Xgo demo GPS fleet-tracking dashboard, inspired by fleet-tracking dashboards — with no third-party branding, logos, text or assets copied.
 
@@ -27,7 +27,7 @@ An original Xgo demo GPS fleet-tracking dashboard, inspired by fleet-tracking da
 Demo data only. No real GPS, no real vehicle tracking, no real location of any person or vehicle, no live data. The demo pins are invented positions overlaid on the map — they are not real locations. The Google Maps background is the one exception to "everything runs in the browser": when online, the map tiles load from Google (no API key, no location is sent to Google by this app); offline, the drawn fallback map is used instead and nothing external loads. Theme, units and acknowledged-alert choices are saved only in this browser (localStorage) and can be cleared with Reset demo data. Privacy: local-only — no account, no server, no tracking.
 
 ## Files
-- `index.html` — single-file app, v100.0
+- `index.html` — single-file app, v1000.0
 
 ## Changelog
 
@@ -64,3 +64,38 @@ Suggested price if listed on Gumroad: US$19. Suggested GitHub repo (private, aft
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## New specifications upgrade — v1000.0 (28 Dec 2026)
+
+Upgraded locally to the Xgo new specifications: version label **v1000.0** shown in the app, a left-hand scrolling icon rail (every button scrolls to the top, a section, or the help/limits section), phone-first responsive layout with no horizontal overflow at 390px, dark terminal professional design, and honest demo/starter limits stated in-app and here. This package stays separate and single-purpose.
+
+### How to use
+
+Open `index.html` in a browser (phone or desktop) — no build step.
+
+1. Watch the 6 demo vehicles on the map and check the stats cards (active, km, fuel, alerts).
+2. Use the simulation controls to pause, step, reset or change speed.
+3. Search/filter/sort the fleet list and tap a vehicle (list or map pin) for its detail.
+4. Review trip history and alerts, and try the Postal Tracker with a demo tracking number.
+
+### Honest limits
+
+Demo data only — no real GPS, no real vehicle or parcel tracking, no live data and no carrier/Australia Post API. Demo pins and parcels are invented and are not real locations.
+
+### Local & privacy
+
+Local-first: theme, units and acknowledged alerts save only in this browser (localStorage), with no account or server. One exception: when online, the Google Maps background tiles load from Google (no API key, and this app sends no location to Google); offline, the drawn fallback map is used instead.
+
+### Guide & promo
+
+Step-by-step guide picture: `guide.png`. Promo video: `promo.mp4`. Both are referenced for the GitHub package where they exist; they are not added by this local upgrade.
+
+### Tests
+
+Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS errors before this package is called upgraded.
+
+### Permission rules & licence
+
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+
+© Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
