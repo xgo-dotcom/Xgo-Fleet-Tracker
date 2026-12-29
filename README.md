@@ -56,7 +56,7 @@ Grouped by milestone; every group below is implemented in this build, not just a
 ## Testing
 jsdom tests: **34/34 pass, 0 JS errors** (14 Dec 2026, v100.0, Postal Tracker suite at `/tmp/postal-test/run.js` — pre-loaded parcels, summary counts, timelines incl. Delivered all-done, filters/search, add/track/normalise, copy/remove, reset, Google Maps 15 s probe fallback untouched, fleet intact) — the original 26/26 plus 11 Google Maps checks — the original 26/26 plus 11 new Google Maps checks (embed present with no API key, centred Coolum Beach zoom 13, overlay pins/depot/route on top, drawn fallback present, Google→drawn→Google toggle, pins clickable and ticking after switching, demo labelling kept, version still v100.0). `node --check` on the script block: PASS. Phone/desktop alignment checked in CSS at 375px (2-column stats, stacked detail, scrolling table, hidden map labels) — no live-browser phone tap-through was done in this run; no file was published.
 
-Suggested price if listed on Gumroad: US$19. Suggested GitHub repo (private, after approval): `Xgo-Fleet-Tracker`. Not published to GitHub, Drive or Gumroad in this upgrade.
+Subscription: A$20/month. Suggested GitHub repo (private, after approval): `Xgo-Fleet-Tracker`. Not published to GitHub, Drive or Gumroad in this upgrade.
 
 ---
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
@@ -96,6 +96,15 @@ Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS e
 
 ### Permission rules & licence
 
-Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Stripe/PayPal needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
 
 © Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
